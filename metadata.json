@@ -1,0 +1,6 @@
+{
+  "name": "Cartão de Natal da Liz",
+  "description": "Cartão de Natal interativo com tema natalino e anime, música Christmas EveL do Stray Kids e colagem especial com mensagem da Liz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
